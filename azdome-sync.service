@@ -1,0 +1,28 @@
+[Unit]
+Description=AzDome Dashcam Auto-Sync Daemon
+Documentation=https://github.com/stranzersweb/AzDomeAttack
+After=network.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=azdome
+WorkingDirectory=/opt/azdome
+ExecStart=/opt/azdome/azdome-sync.sh
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=azdome-sync
+
+# The daemon needs network admin capabilities for WiFi management
+AmbientCapabilities=CAP_NET_ADMIN CAP_NET_RAW
+CapabilityBoundingSet=CAP_NET_ADMIN CAP_NET_RAW
+
+# Hardening
+ProtectSystem=strict
+ReadWritePaths=/opt/azdome /var/run/wpa_supplicant /tmp
+PrivateTmp=false
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,4193 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LIST>
+    <ALLFile>
+        <File>
+            <NAME>2026_0220_221822_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0220_221822_2160F.mp4</FPATH>
+            <SIZE>656057539</SIZE>
+            <TIMECODE>1771625902</TIMECODE>
+            <TIME>2026/02/20 22:18:22</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0220_222123_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0220_222123_2160F.mp4</FPATH>
+            <SIZE>651933416</SIZE>
+            <TIMECODE>1771626083</TIMECODE>
+            <TIME>2026/02/20 22:21:23</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0220_222423_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0220_222423_2160F.mp4</FPATH>
+            <SIZE>637024454</SIZE>
+            <TIMECODE>1771626263</TIMECODE>
+            <TIME>2026/02/20 22:24:23</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0220_222723_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0220_222723_2160F.mp4</FPATH>
+            <SIZE>600771721</SIZE>
+            <TIMECODE>1771626443</TIMECODE>
+            <TIME>2026/02/20 22:27:23</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0220_223024_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0220_223024_2160F.mp4</FPATH>
+            <SIZE>210691230</SIZE>
+            <TIMECODE>1771626624</TIMECODE>
+            <TIME>2026/02/20 22:30:24</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_011417_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_011417_2160F.mp4</FPATH>
+            <SIZE>636897305</SIZE>
+            <TIMECODE>1771636457</TIMECODE>
+            <TIME>2026/02/21 01:14:17</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_011716_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_011716_2160F.mp4</FPATH>
+            <SIZE>661156461</SIZE>
+            <TIMECODE>1771636636</TIMECODE>
+            <TIME>2026/02/21 01:17:16</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_012017_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_012017_2160F.mp4</FPATH>
+            <SIZE>649891517</SIZE>
+            <TIMECODE>1771636817</TIMECODE>
+            <TIME>2026/02/21 01:20:17</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_012317_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_012317_2160F.mp4</FPATH>
+            <SIZE>633323206</SIZE>
+            <TIMECODE>1771636997</TIMECODE>
+            <TIME>2026/02/21 01:23:17</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_012617_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_012617_2160F.mp4</FPATH>
+            <SIZE>639938082</SIZE>
+            <TIMECODE>1771637177</TIMECODE>
+            <TIME>2026/02/21 01:26:17</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_012918_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_012918_2160F.mp4</FPATH>
+            <SIZE>661650733</SIZE>
+            <TIMECODE>1771637358</TIMECODE>
+            <TIME>2026/02/21 01:29:18</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_013218_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_013218_2160F.mp4</FPATH>
+            <SIZE>651438013</SIZE>
+            <TIMECODE>1771637538</TIMECODE>
+            <TIME>2026/02/21 01:32:18</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_013519_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_013519_2160F.mp4</FPATH>
+            <SIZE>623436482</SIZE>
+            <TIMECODE>1771637719</TIMECODE>
+            <TIME>2026/02/21 01:35:19</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_013819_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_013819_2160F.mp4</FPATH>
+            <SIZE>608537634</SIZE>
+            <TIMECODE>1771637899</TIMECODE>
+            <TIME>2026/02/21 01:38:19</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_014119_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_014119_2160F.mp4</FPATH>
+            <SIZE>606381827</SIZE>
+            <TIMECODE>1771638079</TIMECODE>
+            <TIME>2026/02/21 01:41:19</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_014420_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_014420_2160F.mp4</FPATH>
+            <SIZE>619955700</SIZE>
+            <TIMECODE>1771638260</TIMECODE>
+            <TIME>2026/02/21 01:44:20</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_014720_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_014720_2160F.mp4</FPATH>
+            <SIZE>653155649</SIZE>
+            <TIMECODE>1771638440</TIMECODE>
+            <TIME>2026/02/21 01:47:20</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_015021_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_015021_2160F.mp4</FPATH>
+            <SIZE>663891988</SIZE>
+            <TIMECODE>1771638621</TIMECODE>
+            <TIME>2026/02/21 01:50:21</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_015321_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_015321_2160F.mp4</FPATH>
+            <SIZE>670213576</SIZE>
+            <TIMECODE>1771638801</TIMECODE>
+            <TIME>2026/02/21 01:53:21</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_015621_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_015621_2160F.mp4</FPATH>
+            <SIZE>655114296</SIZE>
+            <TIMECODE>1771638981</TIMECODE>
+            <TIME>2026/02/21 01:56:21</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_015922_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_015922_2160F.mp4</FPATH>
+            <SIZE>651313753</SIZE>
+            <TIMECODE>1771639162</TIMECODE>
+            <TIME>2026/02/21 01:59:22</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_020222_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_020222_2160F.mp4</FPATH>
+            <SIZE>649572568</SIZE>
+            <TIMECODE>1771639342</TIMECODE>
+            <TIME>2026/02/21 02:02:22</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_020522_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_020522_2160F.mp4</FPATH>
+            <SIZE>666743417</SIZE>
+            <TIMECODE>1771639522</TIMECODE>
+            <TIME>2026/02/21 02:05:22</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_020823_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_020823_2160F.mp4</FPATH>
+            <SIZE>678293051</SIZE>
+            <TIMECODE>1771639703</TIMECODE>
+            <TIME>2026/02/21 02:08:23</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_021123_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_021123_2160F.mp4</FPATH>
+            <SIZE>677877915</SIZE>
+            <TIMECODE>1771639883</TIMECODE>
+            <TIME>2026/02/21 02:11:23</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_021424_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_021424_2160F.mp4</FPATH>
+            <SIZE>668977146</SIZE>
+            <TIMECODE>1771640064</TIMECODE>
+            <TIME>2026/02/21 02:14:24</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_021724_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_021724_2160F.mp4</FPATH>
+            <SIZE>651832376</SIZE>
+            <TIMECODE>1771640244</TIMECODE>
+            <TIME>2026/02/21 02:17:24</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_022025_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_022025_2160F.mp4</FPATH>
+            <SIZE>656760091</SIZE>
+            <TIMECODE>1771640425</TIMECODE>
+            <TIME>2026/02/21 02:20:25</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_022325_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_022325_2160F.mp4</FPATH>
+            <SIZE>621699402</SIZE>
+            <TIMECODE>1771640605</TIMECODE>
+            <TIME>2026/02/21 02:23:25</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_022625_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_022625_2160F.mp4</FPATH>
+            <SIZE>662534619</SIZE>
+            <TIMECODE>1771640785</TIMECODE>
+            <TIME>2026/02/21 02:26:25</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_022926_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_022926_2160F.mp4</FPATH>
+            <SIZE>648145877</SIZE>
+            <TIMECODE>1771640966</TIMECODE>
+            <TIME>2026/02/21 02:29:26</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_023226_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_023226_2160F.mp4</FPATH>
+            <SIZE>649320275</SIZE>
+            <TIMECODE>1771641146</TIMECODE>
+            <TIME>2026/02/21 02:32:26</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_023527_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_023527_2160F.mp4</FPATH>
+            <SIZE>642285678</SIZE>
+            <TIMECODE>1771641327</TIMECODE>
+            <TIME>2026/02/21 02:35:27</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_023827_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_023827_2160F.mp4</FPATH>
+            <SIZE>651442093</SIZE>
+            <TIMECODE>1771641507</TIMECODE>
+            <TIME>2026/02/21 02:38:27</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_024127_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_024127_2160F.mp4</FPATH>
+            <SIZE>652944938</SIZE>
+            <TIMECODE>1771641687</TIMECODE>
+            <TIME>2026/02/21 02:41:27</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_024428_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_024428_2160F.mp4</FPATH>
+            <SIZE>647274071</SIZE>
+            <TIMECODE>1771641868</TIMECODE>
+            <TIME>2026/02/21 02:44:28</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_024728_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_024728_2160F.mp4</FPATH>
+            <SIZE>575688704</SIZE>
+            <TIMECODE>1771642048</TIMECODE>
+            <TIME>2026/02/21 02:47:28</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_132435_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_132435_2160F.mp4</FPATH>
+            <SIZE>654196977</SIZE>
+            <TIMECODE>1771680275</TIMECODE>
+            <TIME>2026/02/21 13:24:35</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_132734_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_132734_2160F.mp4</FPATH>
+            <SIZE>682273855</SIZE>
+            <TIMECODE>1771680454</TIMECODE>
+            <TIME>2026/02/21 13:27:34</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_133035_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_133035_2160F.mp4</FPATH>
+            <SIZE>673701358</SIZE>
+            <TIMECODE>1771680635</TIMECODE>
+            <TIME>2026/02/21 13:30:35</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_133335_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_133335_2160F.mp4</FPATH>
+            <SIZE>672967869</SIZE>
+            <TIMECODE>1771680815</TIMECODE>
+            <TIME>2026/02/21 13:33:35</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_133635_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_133635_2160F.mp4</FPATH>
+            <SIZE>167005812</SIZE>
+            <TIMECODE>1771680995</TIMECODE>
+            <TIME>2026/02/21 13:36:35</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_134128_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_134128_2160F.mp4</FPATH>
+            <SIZE>685069588</SIZE>
+            <TIMECODE>1771681288</TIMECODE>
+            <TIME>2026/02/21 13:41:28</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_134427_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_134427_2160F.mp4</FPATH>
+            <SIZE>686192896</SIZE>
+            <TIMECODE>1771681467</TIMECODE>
+            <TIME>2026/02/21 13:44:27</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_134727_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_134727_2160F.mp4</FPATH>
+            <SIZE>698441958</SIZE>
+            <TIMECODE>1771681647</TIMECODE>
+            <TIME>2026/02/21 13:47:27</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_135028_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_135028_2160F.mp4</FPATH>
+            <SIZE>709228099</SIZE>
+            <TIMECODE>1771681828</TIMECODE>
+            <TIME>2026/02/21 13:50:28</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_135328_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_135328_2160F.mp4</FPATH>
+            <SIZE>722810213</SIZE>
+            <TIMECODE>1771682008</TIMECODE>
+            <TIME>2026/02/21 13:53:28</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_135629_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_135629_2160F.mp4</FPATH>
+            <SIZE>709353715</SIZE>
+            <TIMECODE>1771682189</TIMECODE>
+            <TIME>2026/02/21 13:56:29</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_135929_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_135929_2160F.mp4</FPATH>
+            <SIZE>706321783</SIZE>
+            <TIMECODE>1771682369</TIMECODE>
+            <TIME>2026/02/21 13:59:29</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_140229_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_140229_2160F.mp4</FPATH>
+            <SIZE>743502962</SIZE>
+            <TIMECODE>1771682549</TIMECODE>
+            <TIME>2026/02/21 14:02:29</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_140530_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_140530_2160F.mp4</FPATH>
+            <SIZE>735674476</SIZE>
+            <TIMECODE>1771682730</TIMECODE>
+            <TIME>2026/02/21 14:05:30</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_140830_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_140830_2160F.mp4</FPATH>
+            <SIZE>723830135</SIZE>
+            <TIMECODE>1771682910</TIMECODE>
+            <TIME>2026/02/21 14:08:30</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_141131_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_141131_2160F.mp4</FPATH>
+            <SIZE>379183744</SIZE>
+            <TIMECODE>1771683091</TIMECODE>
+            <TIME>2026/02/21 14:11:31</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_144601_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_144601_2160F.mp4</FPATH>
+            <SIZE>691044898</SIZE>
+            <TIMECODE>1771685161</TIMECODE>
+            <TIME>2026/02/21 14:46:01</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_144900_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_144900_2160F.mp4</FPATH>
+            <SIZE>694259543</SIZE>
+            <TIMECODE>1771685340</TIMECODE>
+            <TIME>2026/02/21 14:49:00</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_145200_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_145200_2160F.mp4</FPATH>
+            <SIZE>698226192</SIZE>
+            <TIMECODE>1771685520</TIMECODE>
+            <TIME>2026/02/21 14:52:00</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_145501_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_145501_2160F.mp4</FPATH>
+            <SIZE>687428751</SIZE>
+            <TIMECODE>1771685701</TIMECODE>
+            <TIME>2026/02/21 14:55:01</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_145801_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_145801_2160F.mp4</FPATH>
+            <SIZE>5759634</SIZE>
+            <TIMECODE>1771685881</TIMECODE>
+            <TIME>2026/02/21 14:58:01</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_151901_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_151901_2160F.mp4</FPATH>
+            <SIZE>674169634</SIZE>
+            <TIMECODE>1771687141</TIMECODE>
+            <TIME>2026/02/21 15:19:01</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_152201_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_152201_2160F.mp4</FPATH>
+            <SIZE>661416490</SIZE>
+            <TIMECODE>1771687321</TIMECODE>
+            <TIME>2026/02/21 15:22:01</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_152501_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_152501_2160F.mp4</FPATH>
+            <SIZE>653737075</SIZE>
+            <TIMECODE>1771687501</TIMECODE>
+            <TIME>2026/02/21 15:25:01</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_152801_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_152801_2160F.mp4</FPATH>
+            <SIZE>660035492</SIZE>
+            <TIMECODE>1771687681</TIMECODE>
+            <TIME>2026/02/21 15:28:01</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_153102_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_153102_2160F.mp4</FPATH>
+            <SIZE>27126427</SIZE>
+            <TIMECODE>1771687862</TIMECODE>
+            <TIME>2026/02/21 15:31:02</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_171300_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_171300_2160F.mp4</FPATH>
+            <SIZE>696793684</SIZE>
+            <TIMECODE>1771693980</TIMECODE>
+            <TIME>2026/02/21 17:13:00</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_171600_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_171600_2160F.mp4</FPATH>
+            <SIZE>666103518</SIZE>
+            <TIMECODE>1771694160</TIMECODE>
+            <TIME>2026/02/21 17:16:00</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_171900_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_171900_2160F.mp4</FPATH>
+            <SIZE>663662619</SIZE>
+            <TIMECODE>1771694340</TIMECODE>
+            <TIME>2026/02/21 17:19:00</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_172200_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_172200_2160F.mp4</FPATH>
+            <SIZE>680038511</SIZE>
+            <TIMECODE>1771694520</TIMECODE>
+            <TIME>2026/02/21 17:22:00</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_172501_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_172501_2160F.mp4</FPATH>
+            <SIZE>677665873</SIZE>
+            <TIMECODE>1771694701</TIMECODE>
+            <TIME>2026/02/21 17:25:01</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_172801_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_172801_2160F.mp4</FPATH>
+            <SIZE>680486506</SIZE>
+            <TIMECODE>1771694881</TIMECODE>
+            <TIME>2026/02/21 17:28:01</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_173101_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_173101_2160F.mp4</FPATH>
+            <SIZE>677251549</SIZE>
+            <TIMECODE>1771695061</TIMECODE>
+            <TIME>2026/02/21 17:31:01</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_173402_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_173402_2160F.mp4</FPATH>
+            <SIZE>350180951</SIZE>
+            <TIMECODE>1771695242</TIMECODE>
+            <TIME>2026/02/21 17:34:02</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_180503_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_180503_2160F.mp4</FPATH>
+            <SIZE>667150975</SIZE>
+            <TIMECODE>1771697103</TIMECODE>
+            <TIME>2026/02/21 18:05:03</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_180802_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_180802_2160F.mp4</FPATH>
+            <SIZE>689041979</SIZE>
+            <TIMECODE>1771697282</TIMECODE>
+            <TIME>2026/02/21 18:08:02</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_181103_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_181103_2160F.mp4</FPATH>
+            <SIZE>660146403</SIZE>
+            <TIMECODE>1771697463</TIMECODE>
+            <TIME>2026/02/21 18:11:03</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_181403_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_181403_2160F.mp4</FPATH>
+            <SIZE>339819630</SIZE>
+            <TIMECODE>1771697643</TIMECODE>
+            <TIME>2026/02/21 18:14:03</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_191443_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_191443_2160F.mp4</FPATH>
+            <SIZE>690607614</SIZE>
+            <TIMECODE>1771701283</TIMECODE>
+            <TIME>2026/02/21 19:14:43</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_191743_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_191743_2160F.mp4</FPATH>
+            <SIZE>688284056</SIZE>
+            <TIMECODE>1771701463</TIMECODE>
+            <TIME>2026/02/21 19:17:43</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_192043_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_192043_2160F.mp4</FPATH>
+            <SIZE>715999078</SIZE>
+            <TIMECODE>1771701643</TIMECODE>
+            <TIME>2026/02/21 19:20:43</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_192343_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_192343_2160F.mp4</FPATH>
+            <SIZE>650318035</SIZE>
+            <TIMECODE>1771701823</TIMECODE>
+            <TIME>2026/02/21 19:23:43</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_192644_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_192644_2160F.mp4</FPATH>
+            <SIZE>669842704</SIZE>
+            <TIMECODE>1771702004</TIMECODE>
+            <TIME>2026/02/21 19:26:44</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_192944_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_192944_2160F.mp4</FPATH>
+            <SIZE>683998690</SIZE>
+            <TIMECODE>1771702184</TIMECODE>
+            <TIME>2026/02/21 19:29:44</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_193244_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_193244_2160F.mp4</FPATH>
+            <SIZE>604826377</SIZE>
+            <TIMECODE>1771702364</TIMECODE>
+            <TIME>2026/02/21 19:32:44</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_193545_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_193545_2160F.mp4</FPATH>
+            <SIZE>648549610</SIZE>
+            <TIMECODE>1771702545</TIMECODE>
+            <TIME>2026/02/21 19:35:45</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_193845_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_193845_2160F.mp4</FPATH>
+            <SIZE>713972501</SIZE>
+            <TIMECODE>1771702725</TIMECODE>
+            <TIME>2026/02/21 19:38:45</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_194146_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_194146_2160F.mp4</FPATH>
+            <SIZE>679673651</SIZE>
+            <TIMECODE>1771702906</TIMECODE>
+            <TIME>2026/02/21 19:41:46</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_194446_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_194446_2160F.mp4</FPATH>
+            <SIZE>718341633</SIZE>
+            <TIMECODE>1771703086</TIMECODE>
+            <TIME>2026/02/21 19:44:46</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_194747_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_194747_2160F.mp4</FPATH>
+            <SIZE>725197684</SIZE>
+            <TIMECODE>1771703267</TIMECODE>
+            <TIME>2026/02/21 19:47:47</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_195047_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_195047_2160F.mp4</FPATH>
+            <SIZE>729612901</SIZE>
+            <TIMECODE>1771703447</TIMECODE>
+            <TIME>2026/02/21 19:50:47</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_195348_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_195348_2160F.mp4</FPATH>
+            <SIZE>720130265</SIZE>
+            <TIMECODE>1771703628</TIMECODE>
+            <TIME>2026/02/21 19:53:48</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_195648_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_195648_2160F.mp4</FPATH>
+            <SIZE>711127535</SIZE>
+            <TIMECODE>1771703808</TIMECODE>
+            <TIME>2026/02/21 19:56:48</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_195948_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_195948_2160F.mp4</FPATH>
+            <SIZE>694953966</SIZE>
+            <TIMECODE>1771703988</TIMECODE>
+            <TIME>2026/02/21 19:59:48</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_200249_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_200249_2160F.mp4</FPATH>
+            <SIZE>668734770</SIZE>
+            <TIMECODE>1771704169</TIMECODE>
+            <TIME>2026/02/21 20:02:49</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_200549_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_200549_2160F.mp4</FPATH>
+            <SIZE>743912552</SIZE>
+            <TIMECODE>1771704349</TIMECODE>
+            <TIME>2026/02/21 20:05:49</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_200850_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_200850_2160F.mp4</FPATH>
+            <SIZE>702227838</SIZE>
+            <TIMECODE>1771704530</TIMECODE>
+            <TIME>2026/02/21 20:08:50</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_201150_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_201150_2160F.mp4</FPATH>
+            <SIZE>664842072</SIZE>
+            <TIMECODE>1771704710</TIMECODE>
+            <TIME>2026/02/21 20:11:50</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_201450_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_201450_2160F.mp4</FPATH>
+            <SIZE>647454504</SIZE>
+            <TIMECODE>1771704890</TIMECODE>
+            <TIME>2026/02/21 20:14:50</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_201751_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_201751_2160F.mp4</FPATH>
+            <SIZE>636285366</SIZE>
+            <TIMECODE>1771705071</TIMECODE>
+            <TIME>2026/02/21 20:17:51</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_202051_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_202051_2160F.mp4</FPATH>
+            <SIZE>638624733</SIZE>
+            <TIMECODE>1771705251</TIMECODE>
+            <TIME>2026/02/21 20:20:51</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_202352_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_202352_2160F.mp4</FPATH>
+            <SIZE>197117690</SIZE>
+            <TIMECODE>1771705432</TIMECODE>
+            <TIME>2026/02/21 20:23:52</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_203016_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_203016_2160F.mp4</FPATH>
+            <SIZE>717769792</SIZE>
+            <TIMECODE>1771705816</TIMECODE>
+            <TIME>2026/02/21 20:30:16</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_203315_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_203315_2160F.mp4</FPATH>
+            <SIZE>713412846</SIZE>
+            <TIMECODE>1771705995</TIMECODE>
+            <TIME>2026/02/21 20:33:15</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_203616_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_203616_2160F.mp4</FPATH>
+            <SIZE>725544460</SIZE>
+            <TIMECODE>1771706176</TIMECODE>
+            <TIME>2026/02/21 20:36:16</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_203916_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_203916_2160F.mp4</FPATH>
+            <SIZE>717529346</SIZE>
+            <TIMECODE>1771706356</TIMECODE>
+            <TIME>2026/02/21 20:39:16</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_204217_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_204217_2160F.mp4</FPATH>
+            <SIZE>726850817</SIZE>
+            <TIMECODE>1771706537</TIMECODE>
+            <TIME>2026/02/21 20:42:17</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_204517_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_204517_2160F.mp4</FPATH>
+            <SIZE>720739931</SIZE>
+            <TIMECODE>1771706717</TIMECODE>
+            <TIME>2026/02/21 20:45:17</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_204818_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_204818_2160F.mp4</FPATH>
+            <SIZE>873124302</SIZE>
+            <TIMECODE>1771706898</TIMECODE>
+            <TIME>2026/02/21 20:48:18</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_205118_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_205118_2160F.mp4</FPATH>
+            <SIZE>898550229</SIZE>
+            <TIMECODE>1771707078</TIMECODE>
+            <TIME>2026/02/21 20:51:18</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_205418_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_205418_2160F.mp4</FPATH>
+            <SIZE>829440821</SIZE>
+            <TIMECODE>1771707258</TIMECODE>
+            <TIME>2026/02/21 20:54:18</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_205719_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_205719_2160F.mp4</FPATH>
+            <SIZE>660664867</SIZE>
+            <TIMECODE>1771707439</TIMECODE>
+            <TIME>2026/02/21 20:57:19</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_210019_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_210019_2160F.mp4</FPATH>
+            <SIZE>650604639</SIZE>
+            <TIMECODE>1771707619</TIMECODE>
+            <TIME>2026/02/21 21:00:19</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_210320_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_210320_2160F.mp4</FPATH>
+            <SIZE>659334657</SIZE>
+            <TIMECODE>1771707800</TIMECODE>
+            <TIME>2026/02/21 21:03:20</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_210620_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_210620_2160F.mp4</FPATH>
+            <SIZE>654373049</SIZE>
+            <TIMECODE>1771707980</TIMECODE>
+            <TIME>2026/02/21 21:06:20</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_210920_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_210920_2160F.mp4</FPATH>
+            <SIZE>648397929</SIZE>
+            <TIMECODE>1771708160</TIMECODE>
+            <TIME>2026/02/21 21:09:20</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_211221_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_211221_2160F.mp4</FPATH>
+            <SIZE>660934693</SIZE>
+            <TIMECODE>1771708341</TIMECODE>
+            <TIME>2026/02/21 21:12:21</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_211521_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_211521_2160F.mp4</FPATH>
+            <SIZE>659407258</SIZE>
+            <TIMECODE>1771708521</TIMECODE>
+            <TIME>2026/02/21 21:15:21</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_211822_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_211822_2160F.mp4</FPATH>
+            <SIZE>659881703</SIZE>
+            <TIMECODE>1771708702</TIMECODE>
+            <TIME>2026/02/21 21:18:22</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_212122_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_212122_2160F.mp4</FPATH>
+            <SIZE>702911393</SIZE>
+            <TIMECODE>1771708882</TIMECODE>
+            <TIME>2026/02/21 21:21:22</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_212422_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_212422_2160F.mp4</FPATH>
+            <SIZE>690365697</SIZE>
+            <TIMECODE>1771709062</TIMECODE>
+            <TIME>2026/02/21 21:24:22</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_212723_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_212723_2160F.mp4</FPATH>
+            <SIZE>742193847</SIZE>
+            <TIMECODE>1771709243</TIMECODE>
+            <TIME>2026/02/21 21:27:23</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_213023_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_213023_2160F.mp4</FPATH>
+            <SIZE>745510752</SIZE>
+            <TIMECODE>1771709423</TIMECODE>
+            <TIME>2026/02/21 21:30:23</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_213324_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_213324_2160F.mp4</FPATH>
+            <SIZE>687448978</SIZE>
+            <TIMECODE>1771709604</TIMECODE>
+            <TIME>2026/02/21 21:33:24</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_213624_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_213624_2160F.mp4</FPATH>
+            <SIZE>683055917</SIZE>
+            <TIMECODE>1771709784</TIMECODE>
+            <TIME>2026/02/21 21:36:24</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_213924_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_213924_2160F.mp4</FPATH>
+            <SIZE>604866335</SIZE>
+            <TIMECODE>1771709964</TIMECODE>
+            <TIME>2026/02/21 21:39:24</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0221_214225_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0221_214225_2160F.mp4</FPATH>
+            <SIZE>240312320</SIZE>
+            <TIMECODE>1771710145</TIMECODE>
+            <TIME>2026/02/21 21:42:25</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_181253_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_181253_2160F.mp4</FPATH>
+            <SIZE>511823892</SIZE>
+            <TIMECODE>1771783973</TIMECODE>
+            <TIME>2026/02/22 18:12:53</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_181552_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_181552_2160F.mp4</FPATH>
+            <SIZE>517613575</SIZE>
+            <TIMECODE>1771784152</TIMECODE>
+            <TIME>2026/02/22 18:15:52</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_181852_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_181852_2160F.mp4</FPATH>
+            <SIZE>616018425</SIZE>
+            <TIMECODE>1771784332</TIMECODE>
+            <TIME>2026/02/22 18:18:52</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_182153_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_182153_2160F.mp4</FPATH>
+            <SIZE>697392251</SIZE>
+            <TIMECODE>1771784513</TIMECODE>
+            <TIME>2026/02/22 18:21:53</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_182453_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_182453_2160F.mp4</FPATH>
+            <SIZE>674076930</SIZE>
+            <TIMECODE>1771784693</TIMECODE>
+            <TIME>2026/02/22 18:24:53</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_182754_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_182754_2160F.mp4</FPATH>
+            <SIZE>689136387</SIZE>
+            <TIMECODE>1771784874</TIMECODE>
+            <TIME>2026/02/22 18:27:54</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_183054_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_183054_2160F.mp4</FPATH>
+            <SIZE>723533307</SIZE>
+            <TIMECODE>1771785054</TIMECODE>
+            <TIME>2026/02/22 18:30:54</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_183355_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_183355_2160F.mp4</FPATH>
+            <SIZE>674574301</SIZE>
+            <TIMECODE>1771785235</TIMECODE>
+            <TIME>2026/02/22 18:33:55</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_183655_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_183655_2160F.mp4</FPATH>
+            <SIZE>677271521</SIZE>
+            <TIMECODE>1771785415</TIMECODE>
+            <TIME>2026/02/22 18:36:55</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_183956_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_183956_2160F.mp4</FPATH>
+            <SIZE>700191430</SIZE>
+            <TIMECODE>1771785596</TIMECODE>
+            <TIME>2026/02/22 18:39:56</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_184256_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_184256_2160F.mp4</FPATH>
+            <SIZE>645626358</SIZE>
+            <TIMECODE>1771785776</TIMECODE>
+            <TIME>2026/02/22 18:42:56</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_184556_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_184556_2160F.mp4</FPATH>
+            <SIZE>242016256</SIZE>
+            <TIMECODE>1771785956</TIMECODE>
+            <TIME>2026/02/22 18:45:56</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_194740_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_194740_2160F.mp4</FPATH>
+            <SIZE>694655812</SIZE>
+            <TIMECODE>1771789660</TIMECODE>
+            <TIME>2026/02/22 19:47:40</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_195039_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_195039_2160F.mp4</FPATH>
+            <SIZE>685505522</SIZE>
+            <TIMECODE>1771789839</TIMECODE>
+            <TIME>2026/02/22 19:50:39</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_195340_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_195340_2160F.mp4</FPATH>
+            <SIZE>686616352</SIZE>
+            <TIMECODE>1771790020</TIMECODE>
+            <TIME>2026/02/22 19:53:40</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_195640_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_195640_2160F.mp4</FPATH>
+            <SIZE>156078411</SIZE>
+            <TIMECODE>1771790200</TIMECODE>
+            <TIME>2026/02/22 19:56:40</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_200303_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_200303_2160F.mp4</FPATH>
+            <SIZE>689656202</SIZE>
+            <TIMECODE>1771790583</TIMECODE>
+            <TIME>2026/02/22 20:03:03</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_200602_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_200602_2160F.mp4</FPATH>
+            <SIZE>652512375</SIZE>
+            <TIMECODE>1771790762</TIMECODE>
+            <TIME>2026/02/22 20:06:02</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_200902_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_200902_2160F.mp4</FPATH>
+            <SIZE>679334810</SIZE>
+            <TIMECODE>1771790942</TIMECODE>
+            <TIME>2026/02/22 20:09:02</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_201203_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_201203_2160F.mp4</FPATH>
+            <SIZE>614635982</SIZE>
+            <TIMECODE>1771791123</TIMECODE>
+            <TIME>2026/02/22 20:12:03</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0222_201503_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0222_201503_2160F.mp4</FPATH>
+            <SIZE>544681984</SIZE>
+            <TIMECODE>1771791303</TIMECODE>
+            <TIME>2026/02/22 20:15:03</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_121651_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_121651_2160F.mp4</FPATH>
+            <SIZE>743587693</SIZE>
+            <TIMECODE>1771849011</TIMECODE>
+            <TIME>2026/02/23 12:16:51</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_121950_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_121950_2160F.mp4</FPATH>
+            <SIZE>715918959</SIZE>
+            <TIMECODE>1771849190</TIMECODE>
+            <TIME>2026/02/23 12:19:50</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_122250_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_122250_2160F.mp4</FPATH>
+            <SIZE>700475313</SIZE>
+            <TIMECODE>1771849370</TIMECODE>
+            <TIME>2026/02/23 12:22:50</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_122551_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_122551_2160F.mp4</FPATH>
+            <SIZE>524980224</SIZE>
+            <TIMECODE>1771849551</TIMECODE>
+            <TIME>2026/02/23 12:25:51</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_150947_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_150947_2160F.mp4</FPATH>
+            <SIZE>752394660</SIZE>
+            <TIMECODE>1771859387</TIMECODE>
+            <TIME>2026/02/23 15:09:47</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_151246_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_151246_2160F.mp4</FPATH>
+            <SIZE>719777392</SIZE>
+            <TIMECODE>1771859566</TIMECODE>
+            <TIME>2026/02/23 15:12:46</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_151546_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_151546_2160F.mp4</FPATH>
+            <SIZE>721545611</SIZE>
+            <TIMECODE>1771859746</TIMECODE>
+            <TIME>2026/02/23 15:15:46</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_151847_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_151847_2160F.mp4</FPATH>
+            <SIZE>684013180</SIZE>
+            <TIMECODE>1771859927</TIMECODE>
+            <TIME>2026/02/23 15:18:47</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_152147_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_152147_2160F.mp4</FPATH>
+            <SIZE>677810924</SIZE>
+            <TIMECODE>1771860107</TIMECODE>
+            <TIME>2026/02/23 15:21:47</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_152448_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_152448_2160F.mp4</FPATH>
+            <SIZE>579352302</SIZE>
+            <TIMECODE>1771860288</TIMECODE>
+            <TIME>2026/02/23 15:24:48</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_165021_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_165021_2160F.mp4</FPATH>
+            <SIZE>480034058</SIZE>
+            <TIMECODE>1771865421</TIMECODE>
+            <TIME>2026/02/23 16:50:21</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_204749_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_204749_2160F.mp4</FPATH>
+            <SIZE>664395186</SIZE>
+            <TIMECODE>1771879669</TIMECODE>
+            <TIME>2026/02/23 20:47:49</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_205048_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_205048_2160F.mp4</FPATH>
+            <SIZE>667186701</SIZE>
+            <TIMECODE>1771879848</TIMECODE>
+            <TIME>2026/02/23 20:50:48</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_205349_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_205349_2160F.mp4</FPATH>
+            <SIZE>648500652</SIZE>
+            <TIMECODE>1771880029</TIMECODE>
+            <TIME>2026/02/23 20:53:49</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_205649_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_205649_2160F.mp4</FPATH>
+            <SIZE>421252413</SIZE>
+            <TIMECODE>1771880209</TIMECODE>
+            <TIME>2026/02/23 20:56:49</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_213752_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_213752_2160F.mp4</FPATH>
+            <SIZE>664635634</SIZE>
+            <TIMECODE>1771882672</TIMECODE>
+            <TIME>2026/02/23 21:37:52</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_214051_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_214051_2160F.mp4</FPATH>
+            <SIZE>657626966</SIZE>
+            <TIMECODE>1771882851</TIMECODE>
+            <TIME>2026/02/23 21:40:51</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_214351_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_214351_2160F.mp4</FPATH>
+            <SIZE>654286888</SIZE>
+            <TIMECODE>1771883031</TIMECODE>
+            <TIME>2026/02/23 21:43:51</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_214652_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_214652_2160F.mp4</FPATH>
+            <SIZE>675908128</SIZE>
+            <TIMECODE>1771883212</TIMECODE>
+            <TIME>2026/02/23 21:46:52</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_214952_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_214952_2160F.mp4</FPATH>
+            <SIZE>277397736</SIZE>
+            <TIMECODE>1771883392</TIMECODE>
+            <TIME>2026/02/23 21:49:52</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_215216_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_215216_2160F.mp4</FPATH>
+            <SIZE>664002643</SIZE>
+            <TIMECODE>1771883536</TIMECODE>
+            <TIME>2026/02/23 21:52:16</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_215515_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_215515_2160F.mp4</FPATH>
+            <SIZE>650447521</SIZE>
+            <TIMECODE>1771883715</TIMECODE>
+            <TIME>2026/02/23 21:55:15</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_215816_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_215816_2160F.mp4</FPATH>
+            <SIZE>646292734</SIZE>
+            <TIMECODE>1771883896</TIMECODE>
+            <TIME>2026/02/23 21:58:16</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_220116_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_220116_2160F.mp4</FPATH>
+            <SIZE>310829056</SIZE>
+            <TIMECODE>1771884076</TIMECODE>
+            <TIME>2026/02/23 22:01:16</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_222140_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_222140_2160F.mp4</FPATH>
+            <SIZE>562931335</SIZE>
+            <TIMECODE>1771885300</TIMECODE>
+            <TIME>2026/02/23 22:21:40</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0223_222439_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0223_222439_2160F.mp4</FPATH>
+            <SIZE>16916480</SIZE>
+            <TIMECODE>1771885479</TIMECODE>
+            <TIME>2026/02/23 22:24:39</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_111913_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_111913_2160F.mp4</FPATH>
+            <SIZE>719697093</SIZE>
+            <TIMECODE>1771931953</TIMECODE>
+            <TIME>2026/02/24 11:19:13</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_112213_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_112213_2160F.mp4</FPATH>
+            <SIZE>708478629</SIZE>
+            <TIMECODE>1771932133</TIMECODE>
+            <TIME>2026/02/24 11:22:13</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_112513_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_112513_2160F.mp4</FPATH>
+            <SIZE>702541974</SIZE>
+            <TIMECODE>1771932313</TIMECODE>
+            <TIME>2026/02/24 11:25:13</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_112813_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_112813_2160F.mp4</FPATH>
+            <SIZE>692671872</SIZE>
+            <TIMECODE>1771932493</TIMECODE>
+            <TIME>2026/02/24 11:28:13</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_113114_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_113114_2160F.mp4</FPATH>
+            <SIZE>693311262</SIZE>
+            <TIMECODE>1771932674</TIMECODE>
+            <TIME>2026/02/24 11:31:14</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_113414_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_113414_2160F.mp4</FPATH>
+            <SIZE>711162794</SIZE>
+            <TIMECODE>1771932854</TIMECODE>
+            <TIME>2026/02/24 11:34:14</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_113714_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_113714_2160F.mp4</FPATH>
+            <SIZE>697682508</SIZE>
+            <TIMECODE>1771933034</TIMECODE>
+            <TIME>2026/02/24 11:37:14</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_114015_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_114015_2160F.mp4</FPATH>
+            <SIZE>669944260</SIZE>
+            <TIMECODE>1771933215</TIMECODE>
+            <TIME>2026/02/24 11:40:15</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_114315_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_114315_2160F.mp4</FPATH>
+            <SIZE>657936209</SIZE>
+            <TIMECODE>1771933395</TIMECODE>
+            <TIME>2026/02/24 11:43:15</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_114616_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_114616_2160F.mp4</FPATH>
+            <SIZE>190693376</SIZE>
+            <TIMECODE>1771933576</TIMECODE>
+            <TIME>2026/02/24 11:46:16</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_152458_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_152458_2160F.mp4</FPATH>
+            <SIZE>764993911</SIZE>
+            <TIMECODE>1771946698</TIMECODE>
+            <TIME>2026/02/24 15:24:58</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_152757_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_152757_2160F.mp4</FPATH>
+            <SIZE>713995854</SIZE>
+            <TIMECODE>1771946877</TIMECODE>
+            <TIME>2026/02/24 15:27:57</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_153057_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_153057_2160F.mp4</FPATH>
+            <SIZE>710378233</SIZE>
+            <TIMECODE>1771947057</TIMECODE>
+            <TIME>2026/02/24 15:30:57</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_153358_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_153358_2160F.mp4</FPATH>
+            <SIZE>683256623</SIZE>
+            <TIMECODE>1771947238</TIMECODE>
+            <TIME>2026/02/24 15:33:58</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_153658_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_153658_2160F.mp4</FPATH>
+            <SIZE>680898573</SIZE>
+            <TIMECODE>1771947418</TIMECODE>
+            <TIME>2026/02/24 15:36:58</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_153958_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_153958_2160F.mp4</FPATH>
+            <SIZE>557984771</SIZE>
+            <TIMECODE>1771947598</TIMECODE>
+            <TIME>2026/02/24 15:39:58</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_203915_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_203915_2160F.mp4</FPATH>
+            <SIZE>661986056</SIZE>
+            <TIMECODE>1771965555</TIMECODE>
+            <TIME>2026/02/24 20:39:15</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_204214_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_204214_2160F.mp4</FPATH>
+            <SIZE>668815838</SIZE>
+            <TIMECODE>1771965734</TIMECODE>
+            <TIME>2026/02/24 20:42:14</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_204515_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_204515_2160F.mp4</FPATH>
+            <SIZE>647984242</SIZE>
+            <TIMECODE>1771965915</TIMECODE>
+            <TIME>2026/02/24 20:45:15</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_204815_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_204815_2160F.mp4</FPATH>
+            <SIZE>625624667</SIZE>
+            <TIMECODE>1771966095</TIMECODE>
+            <TIME>2026/02/24 20:48:15</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_205115_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_205115_2160F.mp4</FPATH>
+            <SIZE>16855040</SIZE>
+            <TIMECODE>1771966275</TIMECODE>
+            <TIME>2026/02/24 20:51:15</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_213507_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_213507_2160F.mp4</FPATH>
+            <SIZE>660615965</SIZE>
+            <TIMECODE>1771968907</TIMECODE>
+            <TIME>2026/02/24 21:35:07</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_213807_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_213807_2160F.mp4</FPATH>
+            <SIZE>660932456</SIZE>
+            <TIMECODE>1771969087</TIMECODE>
+            <TIME>2026/02/24 21:38:07</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_214107_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_214107_2160F.mp4</FPATH>
+            <SIZE>631347253</SIZE>
+            <TIMECODE>1771969267</TIMECODE>
+            <TIME>2026/02/24 21:41:07</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_214407_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_214407_2160F.mp4</FPATH>
+            <SIZE>621660313</SIZE>
+            <TIMECODE>1771969447</TIMECODE>
+            <TIME>2026/02/24 21:44:07</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_214708_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_214708_2160F.mp4</FPATH>
+            <SIZE>672661039</SIZE>
+            <TIMECODE>1771969628</TIMECODE>
+            <TIME>2026/02/24 21:47:08</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_215008_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_215008_2160F.mp4</FPATH>
+            <SIZE>428698750</SIZE>
+            <TIMECODE>1771969808</TIMECODE>
+            <TIME>2026/02/24 21:50:08</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_215622_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_215622_2160F.mp4</FPATH>
+            <SIZE>658850167</SIZE>
+            <TIMECODE>1771970182</TIMECODE>
+            <TIME>2026/02/24 21:56:22</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_215921_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_215921_2160F.mp4</FPATH>
+            <SIZE>654103027</SIZE>
+            <TIMECODE>1771970361</TIMECODE>
+            <TIME>2026/02/24 21:59:21</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_220221_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_220221_2160F.mp4</FPATH>
+            <SIZE>654120605</SIZE>
+            <TIMECODE>1771970541</TIMECODE>
+            <TIME>2026/02/24 22:02:21</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_220522_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_220522_2160F.mp4</FPATH>
+            <SIZE>631739856</SIZE>
+            <TIMECODE>1771970722</TIMECODE>
+            <TIME>2026/02/24 22:05:22</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_220822_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_220822_2160F.mp4</FPATH>
+            <SIZE>617107378</SIZE>
+            <TIMECODE>1771970902</TIMECODE>
+            <TIME>2026/02/24 22:08:22</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_221123_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_221123_2160F.mp4</FPATH>
+            <SIZE>594608590</SIZE>
+            <TIMECODE>1771971083</TIMECODE>
+            <TIME>2026/02/24 22:11:23</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0224_221423_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0224_221423_2160F.mp4</FPATH>
+            <SIZE>71523368</SIZE>
+            <TIMECODE>1771971263</TIMECODE>
+            <TIME>2026/02/24 22:14:23</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_034712_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_034712_2160F.mp4</FPATH>
+            <SIZE>661634840</SIZE>
+            <TIMECODE>1771991232</TIMECODE>
+            <TIME>2026/02/25 03:47:12</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_035011_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_035011_2160F.mp4</FPATH>
+            <SIZE>662019864</SIZE>
+            <TIMECODE>1771991411</TIMECODE>
+            <TIME>2026/02/25 03:50:11</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_035311_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_035311_2160F.mp4</FPATH>
+            <SIZE>668781214</SIZE>
+            <TIMECODE>1771991591</TIMECODE>
+            <TIME>2026/02/25 03:53:11</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_035612_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_035612_2160F.mp4</FPATH>
+            <SIZE>656501245</SIZE>
+            <TIMECODE>1771991772</TIMECODE>
+            <TIME>2026/02/25 03:56:12</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_035912_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_035912_2160F.mp4</FPATH>
+            <SIZE>644947010</SIZE>
+            <TIMECODE>1771991952</TIMECODE>
+            <TIME>2026/02/25 03:59:12</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_040212_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_040212_2160F.mp4</FPATH>
+            <SIZE>651243153</SIZE>
+            <TIMECODE>1771992132</TIMECODE>
+            <TIME>2026/02/25 04:02:12</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_040513_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_040513_2160F.mp4</FPATH>
+            <SIZE>648681250</SIZE>
+            <TIMECODE>1771992313</TIMECODE>
+            <TIME>2026/02/25 04:05:13</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_040813_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_040813_2160F.mp4</FPATH>
+            <SIZE>651626080</SIZE>
+            <TIMECODE>1771992493</TIMECODE>
+            <TIME>2026/02/25 04:08:13</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_041114_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_041114_2160F.mp4</FPATH>
+            <SIZE>586367999</SIZE>
+            <TIMECODE>1771992674</TIMECODE>
+            <TIME>2026/02/25 04:11:14</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_041414_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_041414_2160F.mp4</FPATH>
+            <SIZE>572305929</SIZE>
+            <TIMECODE>1771992854</TIMECODE>
+            <TIME>2026/02/25 04:14:14</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_041714_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_041714_2160F.mp4</FPATH>
+            <SIZE>576920248</SIZE>
+            <TIMECODE>1771993034</TIMECODE>
+            <TIME>2026/02/25 04:17:14</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_042015_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_042015_2160F.mp4</FPATH>
+            <SIZE>579405999</SIZE>
+            <TIMECODE>1771993215</TIMECODE>
+            <TIME>2026/02/25 04:20:15</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_042315_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_042315_2160F.mp4</FPATH>
+            <SIZE>537194496</SIZE>
+            <TIMECODE>1771993395</TIMECODE>
+            <TIME>2026/02/25 04:23:15</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_125015_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_125015_2160F.mp4</FPATH>
+            <SIZE>675934208</SIZE>
+            <TIMECODE>1772023815</TIMECODE>
+            <TIME>2026/02/25 12:50:15</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_135221_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_135221_2160F.mp4</FPATH>
+            <SIZE>701196286</SIZE>
+            <TIMECODE>1772027541</TIMECODE>
+            <TIME>2026/02/25 13:52:21</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_135520_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_135520_2160F.mp4</FPATH>
+            <SIZE>699189601</SIZE>
+            <TIMECODE>1772027720</TIMECODE>
+            <TIME>2026/02/25 13:55:20</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_135820_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_135820_2160F.mp4</FPATH>
+            <SIZE>55574528</SIZE>
+            <TIMECODE>1772027900</TIMECODE>
+            <TIME>2026/02/25 13:58:20</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_135943_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_135943_2160F.mp4</FPATH>
+            <SIZE>704281147</SIZE>
+            <TIMECODE>1772027983</TIMECODE>
+            <TIME>2026/02/25 13:59:43</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_140242_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_140242_2160F.mp4</FPATH>
+            <SIZE>697665971</SIZE>
+            <TIMECODE>1772028162</TIMECODE>
+            <TIME>2026/02/25 14:02:42</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_140542_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_140542_2160F.mp4</FPATH>
+            <SIZE>695355641</SIZE>
+            <TIMECODE>1772028342</TIMECODE>
+            <TIME>2026/02/25 14:05:42</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_140843_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_140843_2160F.mp4</FPATH>
+            <SIZE>698002436</SIZE>
+            <TIMECODE>1772028523</TIMECODE>
+            <TIME>2026/02/25 14:08:43</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_141143_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_141143_2160F.mp4</FPATH>
+            <SIZE>692424041</SIZE>
+            <TIMECODE>1772028703</TIMECODE>
+            <TIME>2026/02/25 14:11:43</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_141444_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_141444_2160F.mp4</FPATH>
+            <SIZE>698734126</SIZE>
+            <TIMECODE>1772028884</TIMECODE>
+            <TIME>2026/02/25 14:14:44</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_141744_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_141744_2160F.mp4</FPATH>
+            <SIZE>695073856</SIZE>
+            <TIMECODE>1772029064</TIMECODE>
+            <TIME>2026/02/25 14:17:44</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_142044_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_142044_2160F.mp4</FPATH>
+            <SIZE>695500974</SIZE>
+            <TIMECODE>1772029244</TIMECODE>
+            <TIME>2026/02/25 14:20:44</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_142345_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_142345_2160F.mp4</FPATH>
+            <SIZE>695797640</SIZE>
+            <TIMECODE>1772029425</TIMECODE>
+            <TIME>2026/02/25 14:23:45</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_142645_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_142645_2160F.mp4</FPATH>
+            <SIZE>692227668</SIZE>
+            <TIMECODE>1772029605</TIMECODE>
+            <TIME>2026/02/25 14:26:45</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_142946_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_142946_2160F.mp4</FPATH>
+            <SIZE>305524736</SIZE>
+            <TIMECODE>1772029786</TIMECODE>
+            <TIME>2026/02/25 14:29:46</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_144646_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_144646_2160F.mp4</FPATH>
+            <SIZE>720541389</SIZE>
+            <TIMECODE>1772030806</TIMECODE>
+            <TIME>2026/02/25 14:46:46</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_144946_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_144946_2160F.mp4</FPATH>
+            <SIZE>727873475</SIZE>
+            <TIMECODE>1772030986</TIMECODE>
+            <TIME>2026/02/25 14:49:46</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_145246_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_145246_2160F.mp4</FPATH>
+            <SIZE>726681068</SIZE>
+            <TIMECODE>1772031166</TIMECODE>
+            <TIME>2026/02/25 14:52:46</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_145546_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_145546_2160F.mp4</FPATH>
+            <SIZE>669592334</SIZE>
+            <TIMECODE>1772031346</TIMECODE>
+            <TIME>2026/02/25 14:55:46</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_150642_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_150642_2160F.mp4</FPATH>
+            <SIZE>697384713</SIZE>
+            <TIMECODE>1772032002</TIMECODE>
+            <TIME>2026/02/25 15:06:42</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_150942_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_150942_2160F.mp4</FPATH>
+            <SIZE>731056456</SIZE>
+            <TIMECODE>1772032182</TIMECODE>
+            <TIME>2026/02/25 15:09:42</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_151242_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_151242_2160F.mp4</FPATH>
+            <SIZE>731822367</SIZE>
+            <TIMECODE>1772032362</TIMECODE>
+            <TIME>2026/02/25 15:12:42</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_151543_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_151543_2160F.mp4</FPATH>
+            <SIZE>701719513</SIZE>
+            <TIMECODE>1772032543</TIMECODE>
+            <TIME>2026/02/25 15:15:43</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_151843_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_151843_2160F.mp4</FPATH>
+            <SIZE>694746387</SIZE>
+            <TIMECODE>1772032723</TIMECODE>
+            <TIME>2026/02/25 15:18:43</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_152143_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_152143_2160F.mp4</FPATH>
+            <SIZE>618698951</SIZE>
+            <TIMECODE>1772032903</TIMECODE>
+            <TIME>2026/02/25 15:21:43</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_152444_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_152444_2160F.mp4</FPATH>
+            <SIZE>512939931</SIZE>
+            <TIMECODE>1772033084</TIMECODE>
+            <TIME>2026/02/25 15:24:44</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_152744_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_152744_2160F.mp4</FPATH>
+            <SIZE>516910516</SIZE>
+            <TIMECODE>1772033264</TIMECODE>
+            <TIME>2026/02/25 15:27:44</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_153045_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_153045_2160F.mp4</FPATH>
+            <SIZE>528843204</SIZE>
+            <TIMECODE>1772033445</TIMECODE>
+            <TIME>2026/02/25 15:30:45</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_153345_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_153345_2160F.mp4</FPATH>
+            <SIZE>536169864</SIZE>
+            <TIMECODE>1772033625</TIMECODE>
+            <TIME>2026/02/25 15:33:45</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_153645_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_153645_2160F.mp4</FPATH>
+            <SIZE>531310014</SIZE>
+            <TIMECODE>1772033805</TIMECODE>
+            <TIME>2026/02/25 15:36:45</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_153946_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_153946_2160F.mp4</FPATH>
+            <SIZE>393383936</SIZE>
+            <TIMECODE>1772033986</TIMECODE>
+            <TIME>2026/02/25 15:39:46</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_200036_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_200036_2160F.mp4</FPATH>
+            <SIZE>662981053</SIZE>
+            <TIMECODE>1772049636</TIMECODE>
+            <TIME>2026/02/25 20:00:36</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_200335_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_200335_2160F.mp4</FPATH>
+            <SIZE>694486886</SIZE>
+            <TIMECODE>1772049815</TIMECODE>
+            <TIME>2026/02/25 20:03:35</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_200635_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_200635_2160F.mp4</FPATH>
+            <SIZE>656326991</SIZE>
+            <TIMECODE>1772049995</TIMECODE>
+            <TIME>2026/02/25 20:06:35</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_200936_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_200936_2160F.mp4</FPATH>
+            <SIZE>550887424</SIZE>
+            <TIMECODE>1772050176</TIMECODE>
+            <TIME>2026/02/25 20:09:36</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_210345_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_210345_2160F.mp4</FPATH>
+            <SIZE>668966796</SIZE>
+            <TIMECODE>1772053425</TIMECODE>
+            <TIME>2026/02/25 21:03:45</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_210644_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_210644_2160F.mp4</FPATH>
+            <SIZE>659823645</SIZE>
+            <TIMECODE>1772053604</TIMECODE>
+            <TIME>2026/02/25 21:06:44</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_210944_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_210944_2160F.mp4</FPATH>
+            <SIZE>639057461</SIZE>
+            <TIMECODE>1772053784</TIMECODE>
+            <TIME>2026/02/25 21:09:44</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_211245_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_211245_2160F.mp4</FPATH>
+            <SIZE>597675978</SIZE>
+            <TIMECODE>1772053965</TIMECODE>
+            <TIME>2026/02/25 21:12:45</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_211545_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_211545_2160F.mp4</FPATH>
+            <SIZE>598553575</SIZE>
+            <TIMECODE>1772054145</TIMECODE>
+            <TIME>2026/02/25 21:15:45</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_211845_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_211845_2160F.mp4</FPATH>
+            <SIZE>631748496</SIZE>
+            <TIMECODE>1772054325</TIMECODE>
+            <TIME>2026/02/25 21:18:45</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0225_212146_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0225_212146_2160F.mp4</FPATH>
+            <SIZE>100786176</SIZE>
+            <TIMECODE>1772054506</TIMECODE>
+            <TIME>2026/02/25 21:21:46</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_111548_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_111548_2160F.mp4</FPATH>
+            <SIZE>719506200</SIZE>
+            <TIMECODE>1772104548</TIMECODE>
+            <TIME>2026/02/26 11:15:48</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_111847_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_111847_2160F.mp4</FPATH>
+            <SIZE>704571882</SIZE>
+            <TIMECODE>1772104727</TIMECODE>
+            <TIME>2026/02/26 11:18:47</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_112148_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_112148_2160F.mp4</FPATH>
+            <SIZE>735187122</SIZE>
+            <TIMECODE>1772104908</TIMECODE>
+            <TIME>2026/02/26 11:21:48</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_112448_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_112448_2160F.mp4</FPATH>
+            <SIZE>727672024</SIZE>
+            <TIMECODE>1772105088</TIMECODE>
+            <TIME>2026/02/26 11:24:48</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_112749_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_112749_2160F.mp4</FPATH>
+            <SIZE>691920035</SIZE>
+            <TIMECODE>1772105269</TIMECODE>
+            <TIME>2026/02/26 11:27:49</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_113049_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_113049_2160F.mp4</FPATH>
+            <SIZE>693752783</SIZE>
+            <TIMECODE>1772105449</TIMECODE>
+            <TIME>2026/02/26 11:30:49</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_113349_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_113349_2160F.mp4</FPATH>
+            <SIZE>685547699</SIZE>
+            <TIMECODE>1772105629</TIMECODE>
+            <TIME>2026/02/26 11:33:49</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_113650_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_113650_2160F.mp4</FPATH>
+            <SIZE>684909460</SIZE>
+            <TIMECODE>1772105810</TIMECODE>
+            <TIME>2026/02/26 11:36:50</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_113950_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_113950_2160F.mp4</FPATH>
+            <SIZE>538335080</SIZE>
+            <TIMECODE>1772105990</TIMECODE>
+            <TIME>2026/02/26 11:39:50</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_125503_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_125503_2160F.mp4</FPATH>
+            <SIZE>716985379</SIZE>
+            <TIMECODE>1772110503</TIMECODE>
+            <TIME>2026/02/26 12:55:03</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_125802_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_125802_2160F.mp4</FPATH>
+            <SIZE>676954811</SIZE>
+            <TIMECODE>1772110682</TIMECODE>
+            <TIME>2026/02/26 12:58:02</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_130103_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_130103_2160F.mp4</FPATH>
+            <SIZE>664565005</SIZE>
+            <TIMECODE>1772110863</TIMECODE>
+            <TIME>2026/02/26 13:01:03</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_130403_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_130403_2160F.mp4</FPATH>
+            <SIZE>657540890</SIZE>
+            <TIMECODE>1772111043</TIMECODE>
+            <TIME>2026/02/26 13:04:03</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_130703_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_130703_2160F.mp4</FPATH>
+            <SIZE>28938240</SIZE>
+            <TIMECODE>1772111223</TIMECODE>
+            <TIME>2026/02/26 13:07:03</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_130853_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_130853_2160F.mp4</FPATH>
+            <SIZE>690482763</SIZE>
+            <TIMECODE>1772111333</TIMECODE>
+            <TIME>2026/02/26 13:08:53</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_131152_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_131152_2160F.mp4</FPATH>
+            <SIZE>721205482</SIZE>
+            <TIMECODE>1772111512</TIMECODE>
+            <TIME>2026/02/26 13:11:52</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_131453_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_131453_2160F.mp4</FPATH>
+            <SIZE>707255527</SIZE>
+            <TIMECODE>1772111693</TIMECODE>
+            <TIME>2026/02/26 13:14:53</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_131753_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_131753_2160F.mp4</FPATH>
+            <SIZE>705375270</SIZE>
+            <TIMECODE>1772111873</TIMECODE>
+            <TIME>2026/02/26 13:17:53</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_132053_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_132053_2160F.mp4</FPATH>
+            <SIZE>720620896</SIZE>
+            <TIMECODE>1772112053</TIMECODE>
+            <TIME>2026/02/26 13:20:53</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_132354_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_132354_2160F.mp4</FPATH>
+            <SIZE>715017993</SIZE>
+            <TIMECODE>1772112234</TIMECODE>
+            <TIME>2026/02/26 13:23:54</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_132654_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_132654_2160F.mp4</FPATH>
+            <SIZE>696815972</SIZE>
+            <TIMECODE>1772112414</TIMECODE>
+            <TIME>2026/02/26 13:26:54</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_132955_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_132955_2160F.mp4</FPATH>
+            <SIZE>700299829</SIZE>
+            <TIMECODE>1772112595</TIMECODE>
+            <TIME>2026/02/26 13:29:55</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_133255_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_133255_2160F.mp4</FPATH>
+            <SIZE>690763382</SIZE>
+            <TIMECODE>1772112775</TIMECODE>
+            <TIME>2026/02/26 13:32:55</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_133556_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_133556_2160F.mp4</FPATH>
+            <SIZE>714520303</SIZE>
+            <TIMECODE>1772112956</TIMECODE>
+            <TIME>2026/02/26 13:35:56</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_133856_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_133856_2160F.mp4</FPATH>
+            <SIZE>725657511</SIZE>
+            <TIMECODE>1772113136</TIMECODE>
+            <TIME>2026/02/26 13:38:56</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_134156_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_134156_2160F.mp4</FPATH>
+            <SIZE>720790926</SIZE>
+            <TIMECODE>1772113316</TIMECODE>
+            <TIME>2026/02/26 13:41:56</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_134457_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_134457_2160F.mp4</FPATH>
+            <SIZE>717010800</SIZE>
+            <TIMECODE>1772113497</TIMECODE>
+            <TIME>2026/02/26 13:44:57</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_134757_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_134757_2160F.mp4</FPATH>
+            <SIZE>714766257</SIZE>
+            <TIMECODE>1772113677</TIMECODE>
+            <TIME>2026/02/26 13:47:57</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_135058_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_135058_2160F.mp4</FPATH>
+            <SIZE>692771073</SIZE>
+            <TIMECODE>1772113858</TIMECODE>
+            <TIME>2026/02/26 13:50:58</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_135358_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_135358_2160F.mp4</FPATH>
+            <SIZE>594492056</SIZE>
+            <TIMECODE>1772114038</TIMECODE>
+            <TIME>2026/02/26 13:53:58</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_142951_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_142951_2160F.mp4</FPATH>
+            <SIZE>679018243</SIZE>
+            <TIMECODE>1772116191</TIMECODE>
+            <TIME>2026/02/26 14:29:51</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_143250_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_143250_2160F.mp4</FPATH>
+            <SIZE>709246580</SIZE>
+            <TIMECODE>1772116370</TIMECODE>
+            <TIME>2026/02/26 14:32:50</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_143551_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_143551_2160F.mp4</FPATH>
+            <SIZE>709410225</SIZE>
+            <TIMECODE>1772116551</TIMECODE>
+            <TIME>2026/02/26 14:35:51</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_143851_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_143851_2160F.mp4</FPATH>
+            <SIZE>674020693</SIZE>
+            <TIMECODE>1772116731</TIMECODE>
+            <TIME>2026/02/26 14:38:51</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_144151_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_144151_2160F.mp4</FPATH>
+            <SIZE>697015318</SIZE>
+            <TIMECODE>1772116911</TIMECODE>
+            <TIME>2026/02/26 14:41:51</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_144452_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_144452_2160F.mp4</FPATH>
+            <SIZE>716229535</SIZE>
+            <TIMECODE>1772117092</TIMECODE>
+            <TIME>2026/02/26 14:44:52</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_144752_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_144752_2160F.mp4</FPATH>
+            <SIZE>709577154</SIZE>
+            <TIMECODE>1772117272</TIMECODE>
+            <TIME>2026/02/26 14:47:52</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_145052_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_145052_2160F.mp4</FPATH>
+            <SIZE>346628096</SIZE>
+            <TIMECODE>1772117452</TIMECODE>
+            <TIME>2026/02/26 14:50:52</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_145454_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_145454_2160F.mp4</FPATH>
+            <SIZE>680688804</SIZE>
+            <TIMECODE>1772117694</TIMECODE>
+            <TIME>2026/02/26 14:54:54</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_145753_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_145753_2160F.mp4</FPATH>
+            <SIZE>703003166</SIZE>
+            <TIMECODE>1772117873</TIMECODE>
+            <TIME>2026/02/26 14:57:53</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_150054_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_150054_2160F.mp4</FPATH>
+            <SIZE>680660527</SIZE>
+            <TIMECODE>1772118054</TIMECODE>
+            <TIME>2026/02/26 15:00:54</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_150354_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_150354_2160F.mp4</FPATH>
+            <SIZE>697108368</SIZE>
+            <TIMECODE>1772118234</TIMECODE>
+            <TIME>2026/02/26 15:03:54</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_150655_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_150655_2160F.mp4</FPATH>
+            <SIZE>714522703</SIZE>
+            <TIMECODE>1772118415</TIMECODE>
+            <TIME>2026/02/26 15:06:55</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_150955_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_150955_2160F.mp4</FPATH>
+            <SIZE>704175430</SIZE>
+            <TIMECODE>1772118595</TIMECODE>
+            <TIME>2026/02/26 15:09:55</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_151256_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_151256_2160F.mp4</FPATH>
+            <SIZE>714988741</SIZE>
+            <TIMECODE>1772118776</TIMECODE>
+            <TIME>2026/02/26 15:12:56</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_151556_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_151556_2160F.mp4</FPATH>
+            <SIZE>664138050</SIZE>
+            <TIMECODE>1772118956</TIMECODE>
+            <TIME>2026/02/26 15:15:56</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_151856_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_151856_2160F.mp4</FPATH>
+            <SIZE>674090354</SIZE>
+            <TIMECODE>1772119136</TIMECODE>
+            <TIME>2026/02/26 15:18:56</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_152157_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_152157_2160F.mp4</FPATH>
+            <SIZE>671698948</SIZE>
+            <TIMECODE>1772119317</TIMECODE>
+            <TIME>2026/02/26 15:21:57</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_152457_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_152457_2160F.mp4</FPATH>
+            <SIZE>660607251</SIZE>
+            <TIMECODE>1772119497</TIMECODE>
+            <TIME>2026/02/26 15:24:57</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_152758_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_152758_2160F.mp4</FPATH>
+            <SIZE>583525951</SIZE>
+            <TIMECODE>1772119678</TIMECODE>
+            <TIME>2026/02/26 15:27:58</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_153058_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_153058_2160F.mp4</FPATH>
+            <SIZE>471482254</SIZE>
+            <TIMECODE>1772119858</TIMECODE>
+            <TIME>2026/02/26 15:30:58</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_182936_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_182936_2160F.mp4</FPATH>
+            <SIZE>721940592</SIZE>
+            <TIMECODE>1772130576</TIMECODE>
+            <TIME>2026/02/26 18:29:36</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_183235_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_183235_2160F.mp4</FPATH>
+            <SIZE>750041078</SIZE>
+            <TIMECODE>1772130755</TIMECODE>
+            <TIME>2026/02/26 18:32:35</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_183535_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_183535_2160F.mp4</FPATH>
+            <SIZE>749074628</SIZE>
+            <TIMECODE>1772130935</TIMECODE>
+            <TIME>2026/02/26 18:35:35</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_183836_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_183836_2160F.mp4</FPATH>
+            <SIZE>697173904</SIZE>
+            <TIMECODE>1772131116</TIMECODE>
+            <TIME>2026/02/26 18:38:36</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_184136_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_184136_2160F.mp4</FPATH>
+            <SIZE>168225484</SIZE>
+            <TIMECODE>1772131296</TIMECODE>
+            <TIME>2026/02/26 18:41:36</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_203825_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_203825_2160F.mp4</FPATH>
+            <SIZE>662203312</SIZE>
+            <TIMECODE>1772138305</TIMECODE>
+            <TIME>2026/02/26 20:38:25</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_204124_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_204124_2160F.mp4</FPATH>
+            <SIZE>661914836</SIZE>
+            <TIMECODE>1772138484</TIMECODE>
+            <TIME>2026/02/26 20:41:24</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_204424_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_204424_2160F.mp4</FPATH>
+            <SIZE>672464444</SIZE>
+            <TIMECODE>1772138664</TIMECODE>
+            <TIME>2026/02/26 20:44:24</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_204725_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_204725_2160F.mp4</FPATH>
+            <SIZE>424206336</SIZE>
+            <TIMECODE>1772138845</TIMECODE>
+            <TIME>2026/02/26 20:47:25</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_212616_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_212616_2160F.mp4</FPATH>
+            <SIZE>666755300</SIZE>
+            <TIMECODE>1772141176</TIMECODE>
+            <TIME>2026/02/26 21:26:16</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_212915_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_212915_2160F.mp4</FPATH>
+            <SIZE>663137432</SIZE>
+            <TIMECODE>1772141355</TIMECODE>
+            <TIME>2026/02/26 21:29:15</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_213216_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_213216_2160F.mp4</FPATH>
+            <SIZE>649252830</SIZE>
+            <TIMECODE>1772141536</TIMECODE>
+            <TIME>2026/02/26 21:32:16</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0226_213516_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0226_213516_2160F.mp4</FPATH>
+            <SIZE>590449082</SIZE>
+            <TIMECODE>1772141716</TIMECODE>
+            <TIME>2026/02/26 21:35:16</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_184813_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_184813_2160F.mp4</FPATH>
+            <SIZE>473136948</SIZE>
+            <TIMECODE>1772218093</TIMECODE>
+            <TIME>2026/02/27 18:48:13</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_191330_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_191330_2160F.mp4</FPATH>
+            <SIZE>676425759</SIZE>
+            <TIMECODE>1772219610</TIMECODE>
+            <TIME>2026/02/27 19:13:30</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_191630_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_191630_2160F.mp4</FPATH>
+            <SIZE>685072800</SIZE>
+            <TIMECODE>1772219790</TIMECODE>
+            <TIME>2026/02/27 19:16:30</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_191930_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_191930_2160F.mp4</FPATH>
+            <SIZE>677209762</SIZE>
+            <TIMECODE>1772219970</TIMECODE>
+            <TIME>2026/02/27 19:19:30</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_192230_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_192230_2160F.mp4</FPATH>
+            <SIZE>621999927</SIZE>
+            <TIMECODE>1772220150</TIMECODE>
+            <TIME>2026/02/27 19:22:30</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_201440_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_201440_2160F.mp4</FPATH>
+            <SIZE>609726774</SIZE>
+            <TIMECODE>1772223280</TIMECODE>
+            <TIME>2026/02/27 20:14:40</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_201739_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_201739_2160F.mp4</FPATH>
+            <SIZE>674396078</SIZE>
+            <TIMECODE>1772223459</TIMECODE>
+            <TIME>2026/02/27 20:17:39</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_202040_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_202040_2160F.mp4</FPATH>
+            <SIZE>652782967</SIZE>
+            <TIMECODE>1772223640</TIMECODE>
+            <TIME>2026/02/27 20:20:40</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_202340_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_202340_2160F.mp4</FPATH>
+            <SIZE>424828928</SIZE>
+            <TIMECODE>1772223820</TIMECODE>
+            <TIME>2026/02/27 20:23:40</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_202611_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_202611_2160F.mp4</FPATH>
+            <SIZE>647611730</SIZE>
+            <TIMECODE>1772223971</TIMECODE>
+            <TIME>2026/02/27 20:26:11</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_202910_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_202910_2160F.mp4</FPATH>
+            <SIZE>682501447</SIZE>
+            <TIMECODE>1772224150</TIMECODE>
+            <TIME>2026/02/27 20:29:10</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_203210_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_203210_2160F.mp4</FPATH>
+            <SIZE>182430277</SIZE>
+            <TIMECODE>1772224330</TIMECODE>
+            <TIME>2026/02/27 20:32:10</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_203615_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_203615_2160F.mp4</FPATH>
+            <SIZE>671273918</SIZE>
+            <TIMECODE>1772224575</TIMECODE>
+            <TIME>2026/02/27 20:36:15</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_203914_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_203914_2160F.mp4</FPATH>
+            <SIZE>681695625</SIZE>
+            <TIMECODE>1772224754</TIMECODE>
+            <TIME>2026/02/27 20:39:14</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_204214_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_204214_2160F.mp4</FPATH>
+            <SIZE>309668019</SIZE>
+            <TIMECODE>1772224934</TIMECODE>
+            <TIME>2026/02/27 20:42:14</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_204442_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_204442_2160F.mp4</FPATH>
+            <SIZE>688622402</SIZE>
+            <TIMECODE>1772225082</TIMECODE>
+            <TIME>2026/02/27 20:44:42</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_204741_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_204741_2160F.mp4</FPATH>
+            <SIZE>661944851</SIZE>
+            <TIMECODE>1772225261</TIMECODE>
+            <TIME>2026/02/27 20:47:41</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_205042_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_205042_2160F.mp4</FPATH>
+            <SIZE>653423078</SIZE>
+            <TIMECODE>1772225442</TIMECODE>
+            <TIME>2026/02/27 20:50:42</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_205342_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_205342_2160F.mp4</FPATH>
+            <SIZE>650788879</SIZE>
+            <TIMECODE>1772225622</TIMECODE>
+            <TIME>2026/02/27 20:53:42</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_205642_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_205642_2160F.mp4</FPATH>
+            <SIZE>387997696</SIZE>
+            <TIMECODE>1772225802</TIMECODE>
+            <TIME>2026/02/27 20:56:42</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_212743_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_212743_2160F.mp4</FPATH>
+            <SIZE>561186424</SIZE>
+            <TIMECODE>1772227663</TIMECODE>
+            <TIME>2026/02/27 21:27:43</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0227_213042_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0227_213042_2160F.mp4</FPATH>
+            <SIZE>43016157</SIZE>
+            <TIMECODE>1772227842</TIMECODE>
+            <TIME>2026/02/27 21:30:42</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_011708_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_011708_2160F.mp4</FPATH>
+            <SIZE>650539482</SIZE>
+            <TIMECODE>1772241428</TIMECODE>
+            <TIME>2026/02/28 01:17:08</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_012008_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_012008_2160F.mp4</FPATH>
+            <SIZE>651514292</SIZE>
+            <TIMECODE>1772241608</TIMECODE>
+            <TIME>2026/02/28 01:20:08</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_012308_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_012308_2160F.mp4</FPATH>
+            <SIZE>650582261</SIZE>
+            <TIMECODE>1772241788</TIMECODE>
+            <TIME>2026/02/28 01:23:08</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_012608_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_012608_2160F.mp4</FPATH>
+            <SIZE>654192275</SIZE>
+            <TIMECODE>1772241968</TIMECODE>
+            <TIME>2026/02/28 01:26:08</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_012909_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_012909_2160F.mp4</FPATH>
+            <SIZE>635162747</SIZE>
+            <TIMECODE>1772242149</TIMECODE>
+            <TIME>2026/02/28 01:29:09</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_013209_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_013209_2160F.mp4</FPATH>
+            <SIZE>621016345</SIZE>
+            <TIMECODE>1772242329</TIMECODE>
+            <TIME>2026/02/28 01:32:09</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_013509_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_013509_2160F.mp4</FPATH>
+            <SIZE>615366988</SIZE>
+            <TIMECODE>1772242509</TIMECODE>
+            <TIME>2026/02/28 01:35:09</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_013810_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_013810_2160F.mp4</FPATH>
+            <SIZE>631197238</SIZE>
+            <TIMECODE>1772242690</TIMECODE>
+            <TIME>2026/02/28 01:38:10</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_014110_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_014110_2160F.mp4</FPATH>
+            <SIZE>647494599</SIZE>
+            <TIMECODE>1772242870</TIMECODE>
+            <TIME>2026/02/28 01:41:10</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_014411_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_014411_2160F.mp4</FPATH>
+            <SIZE>652203476</SIZE>
+            <TIMECODE>1772243051</TIMECODE>
+            <TIME>2026/02/28 01:44:11</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_014711_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Event/F/2026_0228_014711_2160F.mp4</FPATH>
+            <SIZE>653203145</SIZE>
+            <TIMECODE>1772243231</TIMECODE>
+            <TIME>2026/02/28 01:47:11</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_015012_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_015012_2160F.mp4</FPATH>
+            <SIZE>656367279</SIZE>
+            <TIMECODE>1772243412</TIMECODE>
+            <TIME>2026/02/28 01:50:12</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_015312_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_015312_2160F.mp4</FPATH>
+            <SIZE>578342589</SIZE>
+            <TIMECODE>1772243592</TIMECODE>
+            <TIME>2026/02/28 01:53:12</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_133118_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_133118_2160F.mp4</FPATH>
+            <SIZE>682321137</SIZE>
+            <TIMECODE>1772285478</TIMECODE>
+            <TIME>2026/02/28 13:31:18</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_133417_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_133417_2160F.mp4</FPATH>
+            <SIZE>636550737</SIZE>
+            <TIMECODE>1772285657</TIMECODE>
+            <TIME>2026/02/28 13:34:17</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_133717_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_133717_2160F.mp4</FPATH>
+            <SIZE>696686269</SIZE>
+            <TIMECODE>1772285837</TIMECODE>
+            <TIME>2026/02/28 13:37:17</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_134018_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_134018_2160F.mp4</FPATH>
+            <SIZE>688664325</SIZE>
+            <TIMECODE>1772286018</TIMECODE>
+            <TIME>2026/02/28 13:40:18</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_134318_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_134318_2160F.mp4</FPATH>
+            <SIZE>700340807</SIZE>
+            <TIMECODE>1772286198</TIMECODE>
+            <TIME>2026/02/28 13:43:18</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_134619_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_134619_2160F.mp4</FPATH>
+            <SIZE>688192063</SIZE>
+            <TIMECODE>1772286379</TIMECODE>
+            <TIME>2026/02/28 13:46:19</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_134919_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_134919_2160F.mp4</FPATH>
+            <SIZE>691398909</SIZE>
+            <TIMECODE>1772286559</TIMECODE>
+            <TIME>2026/02/28 13:49:19</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_135220_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_135220_2160F.mp4</FPATH>
+            <SIZE>686731697</SIZE>
+            <TIMECODE>1772286740</TIMECODE>
+            <TIME>2026/02/28 13:52:20</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_135520_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_135520_2160F.mp4</FPATH>
+            <SIZE>694574656</SIZE>
+            <TIMECODE>1772286920</TIMECODE>
+            <TIME>2026/02/28 13:55:20</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_135821_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_135821_2160F.mp4</FPATH>
+            <SIZE>697908658</SIZE>
+            <TIMECODE>1772287101</TIMECODE>
+            <TIME>2026/02/28 13:58:21</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_140121_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_140121_2160F.mp4</FPATH>
+            <SIZE>702790623</SIZE>
+            <TIMECODE>1772287281</TIMECODE>
+            <TIME>2026/02/28 14:01:21</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_140421_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_140421_2160F.mp4</FPATH>
+            <SIZE>699000880</SIZE>
+            <TIMECODE>1772287461</TIMECODE>
+            <TIME>2026/02/28 14:04:21</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_140722_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_140722_2160F.mp4</FPATH>
+            <SIZE>691767261</SIZE>
+            <TIMECODE>1772287642</TIMECODE>
+            <TIME>2026/02/28 14:07:22</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_141022_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_141022_2160F.mp4</FPATH>
+            <SIZE>692513393</SIZE>
+            <TIMECODE>1772287822</TIMECODE>
+            <TIME>2026/02/28 14:10:22</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_141322_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_141322_2160F.mp4</FPATH>
+            <SIZE>691126035</SIZE>
+            <TIMECODE>1772288002</TIMECODE>
+            <TIME>2026/02/28 14:13:22</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_141623_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_141623_2160F.mp4</FPATH>
+            <SIZE>674961133</SIZE>
+            <TIMECODE>1772288183</TIMECODE>
+            <TIME>2026/02/28 14:16:23</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_141923_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_141923_2160F.mp4</FPATH>
+            <SIZE>656449585</SIZE>
+            <TIMECODE>1772288363</TIMECODE>
+            <TIME>2026/02/28 14:19:23</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_142224_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_142224_2160F.mp4</FPATH>
+            <SIZE>58748928</SIZE>
+            <TIMECODE>1772288544</TIMECODE>
+            <TIME>2026/02/28 14:22:24</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_144017_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_144017_2160F.mp4</FPATH>
+            <SIZE>662118605</SIZE>
+            <TIMECODE>1772289617</TIMECODE>
+            <TIME>2026/02/28 14:40:17</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_144316_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_144316_2160F.mp4</FPATH>
+            <SIZE>697117207</SIZE>
+            <TIMECODE>1772289796</TIMECODE>
+            <TIME>2026/02/28 14:43:16</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_144617_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_144617_2160F.mp4</FPATH>
+            <SIZE>692125598</SIZE>
+            <TIMECODE>1772289977</TIMECODE>
+            <TIME>2026/02/28 14:46:17</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_144917_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_144917_2160F.mp4</FPATH>
+            <SIZE>703490458</SIZE>
+            <TIMECODE>1772290157</TIMECODE>
+            <TIME>2026/02/28 14:49:17</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_145218_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_145218_2160F.mp4</FPATH>
+            <SIZE>703067855</SIZE>
+            <TIMECODE>1772290338</TIMECODE>
+            <TIME>2026/02/28 14:52:18</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_145518_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_145518_2160F.mp4</FPATH>
+            <SIZE>691605941</SIZE>
+            <TIMECODE>1772290518</TIMECODE>
+            <TIME>2026/02/28 14:55:18</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_145818_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_145818_2160F.mp4</FPATH>
+            <SIZE>702468035</SIZE>
+            <TIMECODE>1772290698</TIMECODE>
+            <TIME>2026/02/28 14:58:18</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_150119_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_150119_2160F.mp4</FPATH>
+            <SIZE>550108916</SIZE>
+            <TIMECODE>1772290879</TIMECODE>
+            <TIME>2026/02/28 15:01:19</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_150419_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_150419_2160F.mp4</FPATH>
+            <SIZE>83648512</SIZE>
+            <TIMECODE>1772291059</TIMECODE>
+            <TIME>2026/02/28 15:04:19</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_153119_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_153119_2160F.mp4</FPATH>
+            <SIZE>472035903</SIZE>
+            <TIMECODE>1772292679</TIMECODE>
+            <TIME>2026/02/28 15:31:19</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_153644_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_153644_2160F.mp4</FPATH>
+            <SIZE>492020953</SIZE>
+            <TIMECODE>1772293004</TIMECODE>
+            <TIME>2026/02/28 15:36:44</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_153943_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_153943_2160F.mp4</FPATH>
+            <SIZE>478346665</SIZE>
+            <TIMECODE>1772293183</TIMECODE>
+            <TIME>2026/02/28 15:39:43</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_154243_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_154243_2160F.mp4</FPATH>
+            <SIZE>476305130</SIZE>
+            <TIMECODE>1772293363</TIMECODE>
+            <TIME>2026/02/28 15:42:43</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_154544_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_154544_2160F.mp4</FPATH>
+            <SIZE>481975162</SIZE>
+            <TIMECODE>1772293544</TIMECODE>
+            <TIME>2026/02/28 15:45:44</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_154844_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_154844_2160F.mp4</FPATH>
+            <SIZE>303184441</SIZE>
+            <TIMECODE>1772293724</TIMECODE>
+            <TIME>2026/02/28 15:48:44</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_155109_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_155109_2160F.mp4</FPATH>
+            <SIZE>648042575</SIZE>
+            <TIMECODE>1772293869</TIMECODE>
+            <TIME>2026/02/28 15:51:09</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_155408_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_155408_2160F.mp4</FPATH>
+            <SIZE>654483521</SIZE>
+            <TIMECODE>1772294048</TIMECODE>
+            <TIME>2026/02/28 15:54:08</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_155708_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_155708_2160F.mp4</FPATH>
+            <SIZE>682897315</SIZE>
+            <TIMECODE>1772294228</TIMECODE>
+            <TIME>2026/02/28 15:57:08</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_160009_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_160009_2160F.mp4</FPATH>
+            <SIZE>680992917</SIZE>
+            <TIMECODE>1772294409</TIMECODE>
+            <TIME>2026/02/28 16:00:09</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_160309_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_160309_2160F.mp4</FPATH>
+            <SIZE>682111625</SIZE>
+            <TIMECODE>1772294589</TIMECODE>
+            <TIME>2026/02/28 16:03:09</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_160610_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_160610_2160F.mp4</FPATH>
+            <SIZE>679730816</SIZE>
+            <TIMECODE>1772294770</TIMECODE>
+            <TIME>2026/02/28 16:06:10</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_160910_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_160910_2160F.mp4</FPATH>
+            <SIZE>679765214</SIZE>
+            <TIMECODE>1772294950</TIMECODE>
+            <TIME>2026/02/28 16:09:10</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_161210_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_161210_2160F.mp4</FPATH>
+            <SIZE>679974951</SIZE>
+            <TIMECODE>1772295130</TIMECODE>
+            <TIME>2026/02/28 16:12:10</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_161511_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_161511_2160F.mp4</FPATH>
+            <SIZE>634899073</SIZE>
+            <TIMECODE>1772295311</TIMECODE>
+            <TIME>2026/02/28 16:15:11</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_161836_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_161836_2160F.mp4</FPATH>
+            <SIZE>3079989</SIZE>
+            <TIMECODE>1772295516</TIMECODE>
+            <TIME>2026/02/28 16:18:36</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_161838_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_161838_2160F.mp4</FPATH>
+            <SIZE>18760036</SIZE>
+            <TIMECODE>1772295518</TIMECODE>
+            <TIME>2026/02/28 16:18:38</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_161847_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_161847_2160F.mp4</FPATH>
+            <SIZE>3079411</SIZE>
+            <TIMECODE>1772295527</TIMECODE>
+            <TIME>2026/02/28 16:18:47</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_161858_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_161858_2160F.mp4</FPATH>
+            <SIZE>4402979</SIZE>
+            <TIMECODE>1772295538</TIMECODE>
+            <TIME>2026/02/28 16:18:58</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_161911_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_161911_2160F.mp4</FPATH>
+            <SIZE>5697536</SIZE>
+            <TIMECODE>1772295551</TIMECODE>
+            <TIME>2026/02/28 16:19:11</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_161915_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_161915_2160F.mp4</FPATH>
+            <SIZE>100498905</SIZE>
+            <TIMECODE>1772295555</TIMECODE>
+            <TIME>2026/02/28 16:19:15</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_161958_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_161958_2160F.mp4</FPATH>
+            <SIZE>4405928</SIZE>
+            <TIMECODE>1772295598</TIMECODE>
+            <TIME>2026/02/28 16:19:58</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_162003_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_162003_2160F.mp4</FPATH>
+            <SIZE>2300938</SIZE>
+            <TIMECODE>1772295603</TIMECODE>
+            <TIME>2026/02/28 16:20:03</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_162010_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_162010_2160F.mp4</FPATH>
+            <SIZE>3861276</SIZE>
+            <TIMECODE>1772295610</TIMECODE>
+            <TIME>2026/02/28 16:20:10</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_162041_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_162041_2160F.mp4</FPATH>
+            <SIZE>6044136</SIZE>
+            <TIMECODE>1772295641</TIMECODE>
+            <TIME>2026/02/28 16:20:41</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_162045_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Event/F/2026_0228_162045_2160F.mp4</FPATH>
+            <SIZE>14461901</SIZE>
+            <TIMECODE>1772295645</TIMECODE>
+            <TIME>2026/02/28 16:20:45</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_162054_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_162054_2160F.mp4</FPATH>
+            <SIZE>2646845</SIZE>
+            <TIMECODE>1772295654</TIMECODE>
+            <TIME>2026/02/28 16:20:54</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_162057_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_162057_2160F.mp4</FPATH>
+            <SIZE>10540210</SIZE>
+            <TIMECODE>1772295657</TIMECODE>
+            <TIME>2026/02/28 16:20:57</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_162148_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_162148_2160F.mp4</FPATH>
+            <SIZE>3417992</SIZE>
+            <TIMECODE>1772295708</TIMECODE>
+            <TIME>2026/02/28 16:21:48</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_162150_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_162150_2160F.mp4</FPATH>
+            <SIZE>2457835</SIZE>
+            <TIMECODE>1772295710</TIMECODE>
+            <TIME>2026/02/28 16:21:50</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_162224_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_162224_2160F.mp4</FPATH>
+            <SIZE>640294912</SIZE>
+            <TIMECODE>1772295744</TIMECODE>
+            <TIME>2026/02/28 16:22:24</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_162631_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_162631_2160F.mp4</FPATH>
+            <SIZE>41440362</SIZE>
+            <TIMECODE>1772295991</TIMECODE>
+            <TIME>2026/02/28 16:26:31</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+    <ALLFile>
+        <File>
+            <NAME>2026_0228_162654_2160F.mp4</NAME>
+            <FPATH>A:/mnt/tfcard/AZDOME/Normal/F/2026_0228_162654_2160F.mp4</FPATH>
+            <SIZE>601241192</SIZE>
+            <TIMECODE>1772296014</TIMECODE>
+            <TIME>2026/02/28 16:26:54</TIME>
+            <ATTR>32</ATTR>
+        </File>
+    </ALLFile>
+</LIST>

@@ -1,0 +1,71 @@
+SSID: You are not associated with an AirPort network.
+My IP: 192.168.1.10
+Gateway: 192.168.1.254
+Subnet: 192.168.1.0/24
+
+--- ifconfig en0 ---
+en0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>
+	ether 6e:6d:a5:b3:1b:d1
+	inet6 fe80::36:ec5f:8303:5f73%en0 prefixlen 64 secured scopeid 0xe 
+	inet 192.168.1.10 netmask 0xffff0000 broadcast 192.168.255.255
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect
+	status: active
+
+--- route table ---
+Routing tables
+
+Internet:
+Destination        Gateway            Flags               Netif Expire
+default            link#27            UCSg                utun8       
+default            192.168.1.254      UGScIg                en0       
+1.1.1.1            link#27            UHWIig              utun8       
+3.22.30.40         link#27            UHWIig              utun8       
+3.33.235.18        link#27            UHWIig              utun8       
+8.8.8.8            link#27            UHW3Ig              utun8      4
+10                 10.146.37.118      UGSc                utun8       
+10.146.37.64/26    link#27            UCS                 utun8       
+10.146.37.118/32   127.0.0.1          UGSc                  lo0       
+10.146.37.118      link#27            UHWIig              utun8       
+10.146.37.127      link#27            UHWIi               utun8       
+15.197.213.252     link#27            UHWIig              utun8       
+17.248.200.9       link#27            UHW3Ig              utun8     10
+17.248.200.16      link#27            UHW3Ig              utun8     10
+17.248.200.43      link#27            UHW3Ig              utun8     10
+17.248.200.51      link#27            UHW3Ig              utun8     10
+17.248.200.65      link#27            UHW3Ig              utun8     10
+17.248.200.68      link#27            UHW3Ig              utun8     10
+17.253.13.103      link#27            UHWIig              utun8       
+17.253.13.105      link#27            UHWIig              utun8       
+18.211.240.130     link#27            UHWIig              utun8       
+20.190.135.6       link#27            UHWIig              utun8       
+20.190.135.18      link#27            UHWIig              utun8       
+20.190.135.19      link#27            UHWIig              utun8       
+20.221.35.202/32   10.146.37.118      UGSc                utun8       
+34.160.81.0        link#27            UHWIig              utun8       
+
+--- DHCP info ---
+op = BOOTREPLY
+htype = 1
+flags = 0x0
+hlen = 6
+hops = 0
+xid = 0x6cb4e179
+secs = 0
+ciaddr = 0.0.0.0
+yiaddr = 192.168.1.10
+siaddr = 0.0.0.0
+giaddr = 0.0.0.0
+chaddr = 6e:6d:a5:b3:1b:d1
+sname = 
+file = 
+options:
+Options count is 7
+dhcp_message_type (uint8): ACK 0x5
+server_identifier (ip): 192.168.1.254
+lease_time (uint32): 0xd2f00
+subnet_mask (ip): 255.255.0.0
+router (ip_mult): {192.168.1.254}
+domain_name (string): local
+end (none): 

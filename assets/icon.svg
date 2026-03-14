@@ -1,0 +1,29 @@
+<svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="256" height="256" fill="#18181b" rx="24"/>
+
+  <!-- Main dashcam body -->
+  <rect x="48" y="88" width="160" height="100" fill="#ffffff" rx="16"/>
+
+  <!-- Lens circle -->
+  <circle cx="128" cy="138" r="32" fill="#18181b"/>
+
+  <!-- Lens shine/glass effect -->
+  <circle cx="128" cy="138" r="28" fill="none" stroke="#ffffff" stroke-width="2"/>
+
+  <!-- Inner lens detail -->
+  <circle cx="128" cy="138" r="20" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- Mount bracket on top -->
+  <g>
+    <!-- Left mount -->
+    <rect x="64" y="72" width="8" height="16" fill="#ffffff" rx="4"/>
+    <!-- Right mount -->
+    <rect x="184" y="72" width="8" height="16" fill="#ffffff" rx="4"/>
+    <!-- Top connector bar -->
+    <rect x="68" y="68" width="120" height="6" fill="#ffffff" rx="3"/>
+  </g>
+
+  <!-- Small status indicator light -->
+  <circle cx="80" cy="112" r="4" fill="#22c55e" opacity="0.9"/>
+</svg>
